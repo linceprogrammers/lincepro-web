@@ -3,7 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LincePro</title>
+<title>LincePro · Desarrollo de apps web y móviles a medida en Jaén</title>
+<link rel="canonical" href="https://lincepro.es/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="LincePro">
+<meta property="og:url" content="https://lincepro.es/">
+<meta property="og:title" content="LincePro · Convierto tu idea en una app que funciona">
+<meta property="og:description" content="Apps web y móviles a medida para emprendedores y pequeñas empresas, de la idea al lanzamiento y con presupuesto cerrado.">
+<meta property="og:image" content="https://lincepro.es/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="LincePro: un lince ibérico sobre una roca en la Sierra de Andújar al atardecer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12241a">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"LincePro","url":"https://lincepro.es/","image":"https://lincepro.es/img/og.png","description":"Apps web y móviles a medida para emprendedores y pequeñas empresas. Fran, desarrollador con 8 años de experiencia, te acompaña de la idea al lanzamiento. En remoto desde Andújar (Jaén).","email":"fran@lincepro.es","founder":{"@type":"Person","name":"Fran"},"address":{"@type":"PostalAddress","addressLocality":"Andújar","addressRegion":"Jaén","addressCountry":"ES"},"areaServed":{"@type":"Country","name":"España"}}
+</script>
 <meta name="description" content="Apps web y móviles a medida para emprendedores y pequeñas empresas. Fran, desarrollador con 8 años de experiencia, te acompaña de la idea al lanzamiento. En remoto desde Andújar (Jaén).">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -13,7 +29,7 @@
    PICTURE layered sierra at dusk with encinas, a geometric lynx sitting on a granite boulder, facing the headline
    COLOUR deep encina green field, lynx ochre accent, white reading ground; night is the same green-black
    TYPE Archivo 800 display + Inter text
-   LAYOUT laptop: full-bleed scene with headline in the quiet sky at left; under 900px: headline, then scene box, then sections */
+   LAYOUT laptop: full-bleed scene with headline in the quiet sky at left; under 900px: headline, then scene box, then sections (the scene follows the text in the markup) */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1611);--ink:light-dark(#13221a,#e6eee8);--soft:light-dark(#4a5a50,#a9b8ae);--rule:light-dark(#dfe5e0,#24332a);--panel:light-dark(#f2f5f1,#15211a);--green:#1c3526;--deep:#12241a;--ochre:#d99a3d;--ochre-ink:light-dark(#8a5a12,#e6ad57)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -134,6 +150,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
 </nav>
 
 <header class="hero" id="inicio">
+  <div class="wrap">
+    <div class="hero-text">
+      <h1>Convierto tu idea en una app que funciona</h1>
+      <p>Apps web y móviles a medida para emprendedores y pequeñas empresas. Soy Fran, desarrollador con 8 años de experiencia, y te acompaño de la idea al lanzamiento, sin tecnicismos y con un presupuesto claro desde el principio.</p>
+      <div class="ctas">
+        <a class="btn main" href="#contacto">Cuéntame tu proyecto</a>
+        <a class="btn ghost" href="#servicios">Ver servicios</a>
+      </div>
+      <p class="where">En remoto para toda España, desde Andújar (Jaén).</p>
+    </div>
+  </div>
   <div class="scene" aria-hidden="true">
     <svg id="scene" viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMax slice">
       <defs>
@@ -186,17 +213,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
       </g>
     </svg>
   </div>
-  <div class="wrap">
-    <div class="hero-text">
-      <h1>Convierto tu idea en una app que funciona</h1>
-      <p>Apps web y móviles a medida para emprendedores y pequeñas empresas. Soy Fran, desarrollador con 8 años de experiencia, y te acompaño de la idea al lanzamiento, sin tecnicismos y con un presupuesto claro desde el principio.</p>
-      <div class="ctas">
-        <a class="btn main" href="#contacto">Cuéntame tu proyecto</a>
-        <a class="btn ghost" href="#servicios">Ver servicios</a>
-      </div>
-      <p class="where">En remoto para toda España, desde Andújar (Jaén).</p>
-    </div>
-  </div>
 </header>
 
 <main>
@@ -206,15 +222,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
       <h2>Lo que puedo hacer por ti</h2>
       <p>No necesitas saber de tecnología. Tú me cuentas qué quieres conseguir y yo me encargo de cómo hacerlo, explicándote cada decisión con palabras normales.</p>
     </div>
-    <div class="svc" id="svc"></div>
+    <div class="svc" id="svc">
+      <article><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="var(--green)"></rect><rect x="8" y="11" width="28" height="22" rx="3" fill="none" stroke="#d99a3d" stroke-width="3"></rect><path d="M8 17 H36" stroke="#d99a3d" stroke-width="3"></path></svg><h3>Apps web a medida</h3><p>Herramientas que tus clientes o tu equipo usan desde el navegador.</p><ul><li>Reservas, citas y áreas de clientes</li><li>Paneles para gestionar tu negocio</li><li>Plataformas con usuarios, pagos y suscripciones</li><li>Primeras versiones para validar tu idea rápido</li></ul></article>
+      <article><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="var(--green)"></rect><rect x="14" y="7" width="16" height="30" rx="4" fill="none" stroke="#d99a3d" stroke-width="3"></rect><circle cx="22" cy="31" r="2" fill="#d99a3d"></circle></svg><h3>Apps móviles</h3><p>Una sola app para iPhone y Android, hecha con Flutter.</p><ul><li>Un único desarrollo para las dos plataformas</li><li>Publicación en App Store y Google Play</li><li>Notificaciones, pagos y acceso con cuenta</li><li>Conectada con tu web y tus datos</li></ul></article>
+      <article><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="var(--green)"></rect><circle cx="22" cy="22" r="8" fill="none" stroke="#d99a3d" stroke-width="3"></circle><path d="M22 8 V13 M22 31 V36 M8 22 H13 M31 22 H36" stroke="#d99a3d" stroke-width="3" stroke-linecap="round"></path></svg><h3>Automatización e IA</h3><p>Menos tareas repetitivas y más tiempo para lo que importa.</p><ul><li>Conectar las herramientas que ya usas</li><li>Formularios, avisos e informes que se hacen solos</li><li>Asistentes con IA para atender o clasificar</li><li>Análisis de qué procesos merece la pena automatizar</li></ul></article>
+      <article><svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="var(--green)"></rect><path d="M12 30 A11 11 0 1 1 22 33 M12 30 L10 24 M12 30 L18 29" stroke="#d99a3d" stroke-width="3" fill="none" stroke-linecap="round"></path></svg><h3>Mejorar lo que ya tienes</h3><p>Para la app o web que se ha quedado lenta, anticuada o sin nadie que la cuide.</p><ul><li>Revisión del estado de tu aplicación</li><li>Corrección de errores y mejoras de velocidad</li><li>Actualizaciones y seguridad</li><li>Mantenimiento mensual para olvidarte</li></ul></article>
+    </div>
   </div>
 </section>
 
 <section class="band alt" id="metodo">
   <div class="wrap">
     <h2>Cómo trabajo</h2>
-    <ol class="route" id="route"></ol>
-    <div class="modes" id="modes"></div>
+    <ol class="route" id="route">
+      <li><div class="dot">1</div><h3>Me cuentas tu idea</h3><p>Una llamada de 30 minutos, gratis, para entender qué quieres conseguir y para quién.</p></li>
+      <li><div class="dot">2</div><h3>Prototipo y presupuesto</h3><p>Diseño las pantallas principales para que veas tu app antes de construirla, con precio y plazo cerrados.</p></li>
+      <li><div class="dot">3</div><h3>Desarrollo</h3><p>Avances cada semana que puedes probar en tu móvil o navegador y comentar.</p></li>
+      <li><div class="dot">4</div><h3>Lanzamiento y soporte</h3><p>Publico tu app, te enseño a usarla y sigo a tu lado para lo que necesites.</p></li>
+    </ol>
+    <div class="modes" id="modes">
+      <div class="mode"><span class="tag">Para empezar de cero</span><h3>Proyecto llave en mano</h3><p>Tu app o tu automatización completa, con presupuesto y fecha de entrega fijos desde el principio.</p></div>
+      <div class="mode"><span class="tag">Para necesidades puntuales</span><h3>Bolsa de horas</h3><p>Horas que usas cuando las necesitas: cambios, mejoras o ayuda concreta.</p></div>
+      <div class="mode"><span class="tag">Para crecer con tranquilidad</span><h3>Cuota mensual</h3><p>Mantenimiento, mejoras continuas y alguien de confianza al otro lado del teléfono.</p></div>
+    </div>
   </div>
 </section>
 
@@ -238,7 +268,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
     </div>
     <div>
       <h3>Tecnologías con las que trabajo</h3>
-      <div class="chips" id="chips"></div>
+      <div class="chips" id="chips">
+        <span>Python</span>
+        <span>Django</span>
+        <span>Flutter</span>
+        <span>PostgreSQL</span>
+        <span>Celery</span>
+        <span>Redis</span>
+        <span>Docker</span>
+        <span>Git</span>
+        <span>Pytest</span>
+        <span>IA generativa</span>
+      </div>
       <div class="case">
         <h3>Proyecto propio: hablemos.app</h3>
         <p>Una plataforma para que las clínicas atiendan a sus pacientes por videollamada: citas, salas de vídeo y avisos por correo. La he creado de principio a fin y ahora está en fase de demostración con clínicas.</p>
@@ -256,7 +297,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
 <section class="band alt" id="preguntas">
   <div class="wrap faq">
     <h2>Preguntas frecuentes</h2>
-    <div id="faq" style="margin-top:32px"></div>
+    <div id="faq" style="margin-top:32px">
+      <details><summary>No sé nada de tecnología, ¿puedo trabajar contigo?</summary><p>Claro, es justo para quien está pensado este servicio. Te explico cada paso sin jerga y tú decides sobre lo que importa: qué hace la app y para quién.</p></details>
+      <details><summary>¿Cuánto cuesta una app?</summary><p>Depende de lo que tenga que hacer. Tras la primera llamada te envío una propuesta con precio cerrado, y siempre te propongo empezar por una versión sencilla para validar la idea sin arriesgar de más.</p></details>
+      <details><summary>¿Cuánto se tarda?</summary><p>Una primera versión sencilla suele estar en pocas semanas. El plazo exacto va en la propuesta, junto al precio.</p></details>
+      <details><summary>¿La app será mía?</summary><p>Sí. El código, los datos y las cuentas en las tiendas de aplicaciones quedan a tu nombre.</p></details>
+      <details><summary>¿Trabajas en remoto?</summary><p>Sí, con clientes de toda España. Si hace falta, nos vemos en persona para las reuniones importantes.</p></details>
+    </div>
   </div>
 </section>
 
@@ -287,42 +334,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 
 
 <script>
 {
-const icon=p=>`<svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="var(--green)"/>${p}</svg>`;
-const services=[
-  {t:"Apps web a medida",d:"Herramientas que tus clientes o tu equipo usan desde el navegador.",l:["Reservas, citas y áreas de clientes","Paneles para gestionar tu negocio","Plataformas con usuarios, pagos y suscripciones","Primeras versiones para validar tu idea rápido"],i:'<rect x="8" y="11" width="28" height="22" rx="3" fill="none" stroke="#d99a3d" stroke-width="3"/><path d="M8 17 H36" stroke="#d99a3d" stroke-width="3"/>'},
-  {t:"Apps móviles",d:"Una sola app para iPhone y Android, hecha con Flutter.",l:["Un único desarrollo para las dos plataformas","Publicación en App Store y Google Play","Notificaciones, pagos y acceso con cuenta","Conectada con tu web y tus datos"],i:'<rect x="14" y="7" width="16" height="30" rx="4" fill="none" stroke="#d99a3d" stroke-width="3"/><circle cx="22" cy="31" r="2" fill="#d99a3d"/>'},
-  {t:"Automatización e IA",d:"Menos tareas repetitivas y más tiempo para lo que importa.",l:["Conectar las herramientas que ya usas","Formularios, avisos e informes que se hacen solos","Asistentes con IA para atender o clasificar","Análisis de qué procesos merece la pena automatizar"],i:'<circle cx="22" cy="22" r="8" fill="none" stroke="#d99a3d" stroke-width="3"/><path d="M22 8 V13 M22 31 V36 M8 22 H13 M31 22 H36" stroke="#d99a3d" stroke-width="3" stroke-linecap="round"/>'},
-  {t:"Mejorar lo que ya tienes",d:"Para la app o web que se ha quedado lenta, anticuada o sin nadie que la cuide.",l:["Revisión del estado de tu aplicación","Corrección de errores y mejoras de velocidad","Actualizaciones y seguridad","Mantenimiento mensual para olvidarte"],i:'<path d="M12 30 A11 11 0 1 1 22 33 M12 30 L10 24 M12 30 L18 29" stroke="#d99a3d" stroke-width="3" fill="none" stroke-linecap="round"/>'}
-];
-document.getElementById('svc').innerHTML=services.map(s=>`<article>${icon(s.i)}<h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
-
-const steps=[
-  ["Me cuentas tu idea","Una llamada de 30 minutos, gratis, para entender qué quieres conseguir y para quién."],
-  ["Prototipo y presupuesto","Diseño las pantallas principales para que veas tu app antes de construirla, con precio y plazo cerrados."],
-  ["Desarrollo","Avances cada semana que puedes probar en tu móvil o navegador y comentar."],
-  ["Lanzamiento y soporte","Publico tu app, te enseño a usarla y sigo a tu lado para lo que necesites."]
-];
-document.getElementById('route').innerHTML=steps.map((s,i)=>`<li><div class="dot">${i+1}</div><h3>${s[0]}</h3><p>${s[1]}</p></li>`).join('');
-
-const modes=[
-  ["Para empezar de cero","Proyecto llave en mano","Tu app o tu automatización completa, con presupuesto y fecha de entrega fijos desde el principio."],
-  ["Para necesidades puntuales","Bolsa de horas","Horas que usas cuando las necesitas: cambios, mejoras o ayuda concreta."],
-  ["Para crecer con tranquilidad","Cuota mensual","Mantenimiento, mejoras continuas y alguien de confianza al otro lado del teléfono."]
-];
-document.getElementById('modes').innerHTML=modes.map(m=>`<div class="mode"><span class="tag">${m[0]}</span><h3>${m[1]}</h3><p>${m[2]}</p></div>`).join('');
-
-const chips=["Python","Django","Flutter","PostgreSQL","Celery","Redis","Docker","Git","Pytest","IA generativa"];
-document.getElementById('chips').innerHTML=chips.map(c=>`<span>${c}</span>`).join('');
-
-const faq=[
-  ["No sé nada de tecnología, ¿puedo trabajar contigo?","Claro, es justo para quien está pensado este servicio. Te explico cada paso sin jerga y tú decides sobre lo que importa: qué hace la app y para quién."],
-  ["¿Cuánto cuesta una app?","Depende de lo que tenga que hacer. Tras la primera llamada te envío una propuesta con precio cerrado, y siempre te propongo empezar por una versión sencilla para validar la idea sin arriesgar de más."],
-  ["¿Cuánto se tarda?","Una primera versión sencilla suele estar en pocas semanas. El plazo exacto va en la propuesta, junto al precio."],
-  ["¿La app será mía?","Sí. El código, los datos y las cuentas en las tiendas de aplicaciones quedan a tu nombre."],
-  ["¿Trabajas en remoto?","Sí, con clientes de toda España. Si hace falta, nos vemos en persona para las reuniones importantes."]
-];
-document.getElementById('faq').innerHTML=faq.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
-
 let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
 const oaks=[];for(let i=0;i<14;i++){const x=40+i*82+rnd()*40,y=590+rnd()*18,k=.55+rnd()*.5;oaks.push(`<use href="#oak" transform="translate(${x.toFixed(0)} ${y.toFixed(0)}) scale(${k.toFixed(2)})" opacity="${(.7+rnd()*.3).toFixed(2)}"/>`)}
 document.getElementById('oaks').innerHTML=oaks.join('');
